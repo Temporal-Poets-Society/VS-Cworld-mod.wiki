@@ -30,7 +30,7 @@ takes over.
   it is. To leave an existing world alone, set `Enabled` to `false`.
 - **Removing the mod** from a world: the world no longer wraps and its temperatures and seasons go back to vanilla's.
   The sea band stays as terrain, but the Wall and the mod's own ice and sea-ice blocks become unknown blocks.
-- Worlds made with 1.1.0 work in 1.1.1 unchanged. Worlds made with 1.0.x keep their layout; they read `FlattenSeabed`,
+- Worlds made with 1.1.0 or 1.1.1 work in 1.1.2 unchanged. Worlds made with 1.0.x keep their layout; they read `FlattenSeabed`,
   `ExtendTemperatureRange` and `SeamMist` from the config.
 - A world made by a newer Cylinder World is refused by an older one, rather than generated wrongly.
 - A world with Earth's polar layout doesn't start without a matching Earth installed.

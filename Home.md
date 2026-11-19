@@ -5,7 +5,7 @@ east and you arrive back from the west, with no visible edge. The north and sout
 ice. Latitude runs from the north wall to the south wall, and the climate, the sun, day length and the seasons follow
 it, with the southern hemisphere's seasons reversed.
 
-This wiki describes **Cylinder World 1.1.1** for Vintage Story 1.22.
+This wiki describes **Cylinder World 1.1.2** for Vintage Story 1.22.
 
 ![On a raft at sea, just after crossing the seam: nothing marks the jump](images/seam-raft-after-jump.webp)
 
@@ -18,7 +18,7 @@ This wiki describes **Cylinder World 1.1.1** for Vintage Story 1.22.
 
 ## Install
 
-1. Put `cylinderworld-1.1.1.zip` into your `Mods` folder (on a server, the server's `Mods` folder; players get it
+1. Put `cylinderworld-1.1.2.zip` into your `Mods` folder (on a server, the server's `Mods` folder; players get it
    from the server or install the same zip).
 2. Create a **new world**. If you add the mod to an existing world it still switches on: the world wraps and new chunks get the seam sea,
    walls and planet climate, but chunks already generated near the edges keep their terrain and the spawn stays where
@@ -45,5 +45,5 @@ This wiki describes **Cylinder World 1.1.1** for Vintage Story 1.22.
 
 ## Versions and problems
 
-1.1.1 is the current release. Report problems on the mod's Mod DB page or in this repository's issues, if they are
+1.1.2 is the current release. Report problems on the mod's Mod DB page or in this repository's issues, if they are
 enabled. The game's server log (`Logs/server-main.log`) has lines marked `[cylinderworld]` that help.
